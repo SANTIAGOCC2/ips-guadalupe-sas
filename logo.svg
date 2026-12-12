@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 156" role="img" aria-labelledby="title">
+  <title id="title">IPS Guadalupe SAS</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M47 48h25v25h25v27H72v25H47v-25H22V73h25V48Z" fill="#155391" stroke="#155391" stroke-width="4"/>
+    <path d="M58 48c31-5 35 23 14 43-13 12-29 24-22 42 5 12 17 17 29 18" stroke="#69ad2c" stroke-width="9"/>
+    <path d="M67 54c20-12 30-7 38-1M78 40c19-17 37-15 51-6M86 29c19-17 38-16 52-6" stroke="#69ad2c" stroke-width="5"/>
+    <path d="M208 47c30-13 57-13 82-6" stroke="#69ad2c" stroke-width="4"/>
+  </g>
+  <circle cx="112" cy="41" r="11" fill="#69ad2c"/>
+  <text x="206" y="58" fill="#69ad2c" font-family="Arial, sans-serif" font-size="48" font-style="italic" font-weight="800">IPS</text>
+  <text x="125" y="119" fill="#155391" font-family="cursive" font-size="69" font-style="italic" font-weight="700" letter-spacing="-5">Guadalupe</text>
+  <path d="M206 129c30 29 80 7 110-2 43-12 76-5 98 4" fill="none" stroke="#155391" stroke-linecap="round" stroke-width="4"/>
+  <text x="441" y="143" fill="#69ad2c" font-family="Arial, sans-serif" font-size="26" font-style="italic" font-weight="800">S.A.S</text>
+</svg>
